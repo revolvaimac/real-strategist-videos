@@ -1,0 +1,34 @@
+name: Post new video to X and Substack
+on:
+  schedule:
+    - cron: "40 0 * * *"   # 7:40 PM Eastern (standard time); 8:40 PM in summer
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test everything but don't publish"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: poster
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post
+        env:
+          BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
+          SUBSTACK_SID: ${{ secrets.SUBSTACK_SID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: python3 post_new.py
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "real-strategist-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posted.json last_run.json
+          git diff --cached --quiet || git commit -m "Nightly post run $(date -u +%FT%TZ)"
+          git push
