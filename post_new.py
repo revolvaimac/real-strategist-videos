@@ -182,8 +182,20 @@ def post_x(fn, text):
 
 
 # ---------- Substack ----------
+SID = None
+
+
+def sid_variants():
+    import urllib.parse
+    raw = os.environ.get("SUBSTACK_SID", "").strip().strip('"').strip("'")
+    if raw.lower().startswith("substack.sid="):
+        raw = raw.split("=", 1)[1]
+    vs = [raw, urllib.parse.unquote(raw), urllib.parse.quote(raw, safe="")]
+    return [v for i, v in enumerate(vs) if v and v not in vs[:i]]
+
+
 def sub(path, data=None):
-    return http(PUB + path, data, {"Cookie": "substack.sid=" + os.environ["SUBSTACK_SID"],
+    return http(PUB + path, data, {"Cookie": "substack.sid=" + SID,
                                    "Origin": PUB, "Referer": PUB + "/publish/post"})
 
 
@@ -222,14 +234,23 @@ def post_substack(v):
 
 def sub_delete(did):
     http(PUB + f"/api/v1/drafts/{did}", None,
-         {"Cookie": "substack.sid=" + os.environ["SUBSTACK_SID"], "Origin": PUB}, method="DELETE")
+         {"Cookie": "substack.sid=" + SID, "Origin": PUB}, method="DELETE")
 
 
 def substack_ok():
-    if not os.environ.get("SUBSTACK_SID"):
+    global SID
+    vs = sid_variants()
+    if not vs:
         return "no SUBSTACK_SID secret"
-    s, _ = sub("/api/v1/drafts?offset=0&limit=1")
-    return None if s == 200 else f"Substack sign-in expired (HTTP {s})"
+    info = []
+    for v in vs:
+        SID = v
+        s, x = sub("/api/v1/drafts?offset=0&limit=1")
+        if s == 200:
+            return None
+        info.append(f"{s} {x[:60]!r}")
+    print(f"SUBSTACK_SID length {len(vs[0])}, starts {vs[0][:4]!r}; tries: {info}")
+    return f"Substack sign-in not accepted (HTTP {s})"
 
 
 # ---------- main ----------
