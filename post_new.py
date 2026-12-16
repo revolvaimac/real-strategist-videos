@@ -265,9 +265,10 @@ def main():
     if DRY and not new_x and not new_s and vids:
         new_x = new_s = [vids[-1]]  # exercise the full path on the latest video
     assets = release_assets() if new_x else []
-    s_err = substack_ok() if new_s else None
-    if s_err:
-        run["problems"].append(s_err)
+    # Substack sits behind a Cloudflare bot check that blocks cloud servers,
+    # so Substack posts are left for the 8 PM check to publish from the Mac.
+    s_err = "handled from the Mac" if new_s else None
+    run["substack_pending"] = [{"video": v["id"], "title": v["title"], "desc": v["desc"]} for v in new_s]
     for v in sorted({v["id"]: v for v in new_x + new_s}.values(), key=lambda v: v["published"]):
         item = {"video": v["id"], "title": v["title"]}
         if v in new_x:
