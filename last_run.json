@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T15:56:52+00:00",
+ "at": "2026-12-16T15:58:28+00:00",
  "dry_run": true,
  "items": [
   {
@@ -7,11 +7,13 @@
    "title": "How I Lost a $20,000 Listing Overnight #shorts",
    "file": "how-i-lost-a-20-000-bristol-listing.mp4",
    "match": 0.78,
-   "x": "failed: Buffer upload 401: {\"error\":\"unauthorized\"}"
+   "x": {
+    "dry_run": true,
+    "asset": "6b22b526140069aa9efefbb8"
+   }
   }
  ],
  "problems": [
-  "no SUBSTACK_SID secret",
-  "X failed 'How I Lost a $20,000 Listing Overnight #shorts': Buffer upload 401: {\"error\":\"unauthorized\"}"
+  "no SUBSTACK_SID secret"
  ]
 }
