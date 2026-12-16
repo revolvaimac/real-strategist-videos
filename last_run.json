@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T15:58:28+00:00",
+ "at": "2026-12-16T16:46:09+00:00",
  "dry_run": true,
  "items": [
   {
@@ -9,11 +9,11 @@
    "match": 0.78,
    "x": {
     "dry_run": true,
-    "asset": "6b22b526140069aa9efefbb8"
+    "asset": "6b22c053d96aecbee06f70e0"
    }
   }
  ],
  "problems": [
-  "no SUBSTACK_SID secret"
+  "Substack sign-in expired (HTTP 403)"
  ]
 }
