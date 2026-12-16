@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T16:48:34+00:00",
+ "at": "2026-12-16T16:50:43+00:00",
  "dry_run": true,
  "items": [
   {
@@ -9,11 +9,16 @@
    "match": 0.78,
    "x": {
     "dry_run": true,
-    "asset": "6b22c0e4fec18a0efecc6d25"
+    "asset": "6b22c164fec18a0efecc6dea"
    }
   }
  ],
- "problems": [
-  "Substack sign-in not accepted (HTTP 403)"
+ "problems": [],
+ "substack_pending": [
+  {
+   "video": "aWNEbvc8CYQ",
+   "title": "How I Lost a $20,000 Listing Overnight #shorts",
+   "desc": "\"Where do we sign?\" I had nothing to sign. By lunch the next day, the listing was gone.\n\nFrom that day on, my car was my office.\n\nEdited and enhanced by AI.\n\nFollow for the next move.\n#realestateagent #listingagent #realestatetips"
+  }
  ]
 }
