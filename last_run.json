@@ -1,24 +1,24 @@
 {
- "at": "2026-12-16T16:50:43+00:00",
- "dry_run": true,
+ "at": "2026-12-17T01:05:14+00:00",
+ "dry_run": false,
  "items": [
   {
-   "video": "aWNEbvc8CYQ",
-   "title": "How I Lost a $20,000 Listing Overnight #shorts",
-   "file": "how-i-lost-a-20-000-bristol-listing.mp4",
-   "match": 0.78,
+   "video": "kLW-YKsIw4s",
+   "title": "Stop Trading Money for Approval #shorts",
+   "file": "stop-trading-money-for-approval.mp4",
+   "match": 1.0,
    "x": {
-    "dry_run": true,
-    "asset": "6b22c164fec18a0efecc6dea"
+    "buffer_id": "6b23354eb6be098f5946781c",
+    "url": "https://twitter.com/RealStoicMind/status/2133367942943223876"
    }
   }
  ],
  "problems": [],
  "substack_pending": [
   {
-   "video": "aWNEbvc8CYQ",
-   "title": "How I Lost a $20,000 Listing Overnight #shorts",
-   "desc": "\"Where do we sign?\" I had nothing to sign. By lunch the next day, the listing was gone.\n\nFrom that day on, my car was my office.\n\nEdited and enhanced by AI.\n\nFollow for the next move.\n#realestateagent #listingagent #realestatetips"
+   "video": "kLW-YKsIw4s",
+   "title": "Stop Trading Money for Approval #shorts",
+   "desc": "The best advice I ever got was four words long, and I hated it.\n\nYou don't need to be liked. You need to be the best strategist in the room.\n\nEdited and enhanced by AI.\n\nFollow for the next move.\n#realestateagent #realestatemindset #realestatenegotiation"
   }
  ]
 }
