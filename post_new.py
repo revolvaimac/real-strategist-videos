@@ -41,7 +41,11 @@ def http(url, data=None, headers=None, method=None):
 
 # ---------- YouTube ----------
 def videos():
-    s, x = http(f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL}")
+    for i in range(6):
+        s, x = http(f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL}")
+        if s == 200:
+            break
+        time.sleep(20 * (i + 1))
     if s != 200:
         raise RuntimeError(f"YouTube feed {s}")
     out = []

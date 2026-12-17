@@ -1,7 +1,11 @@
 name: Post new video to X and Substack
 on:
   schedule:
-    - cron: "40 0 * * *"   # 7:40 PM Eastern (standard time); 8:40 PM in summer
+    # 7:40 PM Eastern, with backups in case GitHub delays or YouTube hiccups
+    # (already-posted videos are never posted twice)
+    - cron: "40 0 * * *"
+    - cron: "40 2 * * *"
+    - cron: "40 12 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
