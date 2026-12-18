@@ -1,24 +1,7 @@
 {
- "at": "2026-12-18T01:05:29+00:00",
+ "at": "2026-12-18T05:52:35+00:00",
  "dry_run": false,
- "items": [
-  {
-   "video": "xLWcV6C1TLM",
-   "title": "Don't Be the Source of Information #shorts",
-   "file": "don-t-be-the-source-of-information.mp4",
-   "match": 1.0,
-   "x": {
-    "buffer_id": "6b2486dcfe56bf747cdba869",
-    "url": "https://twitter.com/RealStoicMind/status/2133730380582719848"
-   }
-  }
- ],
+ "items": [],
  "problems": [],
- "substack_pending": [
-  {
-   "video": "xLWcV6C1TLM",
-   "title": "Don't Be the Source of Information #shorts",
-   "desc": "\"There are hardwood floors under the carpet.\" That's how agents get sued.\n\nYou're never the source. You're the source of the source.\n\nEdited and enhanced by AI.\n\nFollow for the next move.\n#realestateagent #newrealestateagent #realestatetips"
-  }
- ]
+ "substack_pending": []
 }
