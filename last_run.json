@@ -1,18 +1,19 @@
 {
- "at": "2026-12-19T01:05:16+00:00",
+ "at": "2026-12-19T01:07:48+00:00",
  "dry_run": false,
  "items": [
   {
    "video": "v1aYhRDRauE",
    "title": "Some See a Tired House. A Strategist Sees the Endgame. #shorts",
-   "file": null,
-   "match": 0.15,
-   "x": "skipped: no release file clearly matches"
+   "file": "reel-ranch-exterior-9x16.mp4",
+   "match": "caption",
+   "x": {
+    "buffer_id": "6b25d8e60f5247b3d5a2f0e5",
+    "url": "https://twitter.com/RealStoicMind/status/2134093336210215057"
+   }
   }
  ],
- "problems": [
-  "X skipped 'Some See a Tired House. A Strategist Sees the Endgame. #shorts': no matching file"
- ],
+ "problems": [],
  "substack_pending": [
   {
    "video": "v1aYhRDRauE",
