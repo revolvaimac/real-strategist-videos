@@ -1,7 +1,23 @@
 {
- "at": "2026-12-18T17:52:56+00:00",
+ "at": "2026-12-19T01:05:16+00:00",
  "dry_run": false,
- "items": [],
- "problems": [],
- "substack_pending": []
+ "items": [
+  {
+   "video": "v1aYhRDRauE",
+   "title": "Some See a Tired House. A Strategist Sees the Endgame. #shorts",
+   "file": null,
+   "match": 0.15,
+   "x": "skipped: no release file clearly matches"
+  }
+ ],
+ "problems": [
+  "X skipped 'Some See a Tired House. A Strategist Sees the Endgame. #shorts': no matching file"
+ ],
+ "substack_pending": [
+  {
+   "video": "v1aYhRDRauE",
+   "title": "Some See a Tired House. A Strategist Sees the Endgame. #shorts",
+   "desc": "Some people see a tired house. A strategist sees the endgame before the first move. That's the whole idea behind Checkmate: plan the finish, then play the moves.\n\nEdited and enhanced by AI.\n\n#realestate #strategy #checkmate #beforeandafter"
+  }
+ ]
 }
