@@ -22,6 +22,10 @@ AI = "Edited and enhanced by AI."
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 DRY = os.environ.get("DRY_RUN") == "1"
 HERE = os.path.dirname(os.path.abspath(__file__))
+try:
+    FILE_MAP = json.load(open(os.path.join(HERE, "file_map.json")))
+except FileNotFoundError:
+    FILE_MAP = {}
 
 
 def http(url, data=None, headers=None, method=None):
@@ -277,6 +281,9 @@ def main():
         item = {"video": v["id"], "title": v["title"]}
         if v in new_x:
             fn, score = match_file(v["title"], assets)
+            for key, f in FILE_MAP.items():  # videos whose title doesn't match a file name
+                if key in v["desc"] and f in assets:
+                    fn, score = f, "caption"
             item["file"], item["match"] = fn, score
             if not fn:
                 item["x"] = "skipped: no release file clearly matches"
