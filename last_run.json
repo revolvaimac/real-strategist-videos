@@ -1,10 +1,20 @@
 {
- "at": "2026-12-19T17:16:49+00:00",
+ "at": "2026-12-20T01:04:59+00:00",
  "dry_run": false,
  "items": [
   {
    "video": "v1aYhRDRauE",
    "title": "Some See a Tired House. A Strategist Sees the Endgame. #shorts"
+  },
+  {
+   "video": "3vo8e2BhY_Q",
+   "title": "Every Move Planned Before the First Nail #shorts",
+   "file": "reel-cape-exterior-9x16.mp4",
+   "match": "caption",
+   "x": {
+    "buffer_id": "6b2729bec7a6e541bdff861c",
+    "url": "https://twitter.com/RealStoicMind/status/2134455019499835407"
+   }
   }
  ],
  "problems": [],
@@ -13,6 +23,11 @@
    "video": "v1aYhRDRauE",
    "title": "Some See a Tired House. A Strategist Sees the Endgame. #shorts",
    "desc": "Some people see a tired house. A strategist sees the endgame before the first move. That's the whole idea behind Checkmate: plan the finish, then play the moves.\n\nEdited and enhanced by AI.\n\n#realestate #strategy #checkmate #beforeandafter"
+  },
+  {
+   "video": "3vo8e2BhY_Q",
+   "title": "Every Move Planned Before the First Nail #shorts",
+   "desc": "Every move planned before the first nail. Real estate rewards the person who sees the whole board, not just the next square.\n\nEdited and enhanced by AI.\n\n#realestate #strategy #checkmate #renovation"
   }
  ]
 }
