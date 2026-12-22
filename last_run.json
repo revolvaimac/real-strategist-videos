@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T21:17:14+00:00",
+ "at": "2026-12-22T01:05:03+00:00",
  "dry_run": false,
  "items": [
   {
@@ -13,6 +13,16 @@
   {
    "video": "01E_c8iZHTc",
    "title": "Demo Day Is Move One, Not the Last #shorts"
+  },
+  {
+   "video": "HTOlLGGAAW0",
+   "title": "A Gut Job Isn't a Setback. It's an Opening. #shorts",
+   "file": "reel-cape-bath-9x16.mp4",
+   "match": "caption",
+   "x": {
+    "buffer_id": "6b29ccc1b3b57be55d09fc29",
+    "url": "https://twitter.com/RealStoicMind/status/2135179808212443546"
+   }
   }
  ],
  "problems": [],
@@ -31,6 +41,11 @@
    "video": "01E_c8iZHTc",
    "title": "Demo Day Is Move One, Not the Last #shorts",
    "desc": "Demo day is move one, not the last. The people who win know the opening is only the start of the game.\n\nEdited and enhanced by AI.\n\n#realestate #strategy #checkmate #renovation"
+  },
+  {
+   "video": "HTOlLGGAAW0",
+   "title": "A Gut Job Isn't a Setback. It's an Opening. #shorts",
+   "desc": "A gut job isn't a setback. It's an opening. In chess and in real estate, what looks like a loss is often the position you needed.\n\nEdited and enhanced by AI.\n\n#realestate #strategy #checkmate #beforeandafter"
   }
  ]
 }
