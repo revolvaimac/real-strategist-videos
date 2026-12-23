@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T19:37:39+00:00",
+ "at": "2026-12-23T01:05:00+00:00",
  "dry_run": false,
  "items": [
   {
@@ -17,6 +17,16 @@
   {
    "video": "HTOlLGGAAW0",
    "title": "A Gut Job Isn't a Setback. It's an Opening. #shorts"
+  },
+  {
+   "video": "3tEyshuDVh8",
+   "title": "Same Walls. New Value. #shorts",
+   "file": "reel-ranch-kitchen-9x16.mp4",
+   "match": "caption",
+   "x": {
+    "buffer_id": "6b2b1e42a30292cd83384b12",
+    "url": "https://twitter.com/RealStoicMind/status/2135542198569439642"
+   }
   }
  ],
  "problems": [],
@@ -40,6 +50,11 @@
    "video": "HTOlLGGAAW0",
    "title": "A Gut Job Isn't a Setback. It's an Opening. #shorts",
    "desc": "A gut job isn't a setback. It's an opening. In chess and in real estate, what looks like a loss is often the position you needed.\n\nEdited and enhanced by AI.\n\n#realestate #strategy #checkmate #beforeandafter"
+  },
+  {
+   "video": "3tEyshuDVh8",
+   "title": "Same Walls. New Value. #shorts",
+   "desc": "Same walls. New value. The board doesn't change. How you play it does.\n\nEdited and enhanced by AI.\n\n#realestate #strategy #checkmate #kitchenremodel"
   }
  ]
 }
