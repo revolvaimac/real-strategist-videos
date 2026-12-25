@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T19:14:15+00:00",
+ "at": "2026-12-25T01:04:58+00:00",
  "dry_run": false,
  "items": [
   {
@@ -25,6 +25,16 @@
   {
    "video": "Nzj6ZNb7tR4",
    "title": "Patience Is a Strategy. One Room at a Time. #shorts"
+  },
+  {
+   "video": "GxRO0ZRUj9M",
+   "title": "Where Others See Risk, a Strategist Sees a Plan #shorts",
+   "file": "reel-cape-story-9x16.mp4",
+   "match": "caption",
+   "x": {
+    "buffer_id": "6b2dc13f9150bd720a0cf94d",
+    "url": "https://twitter.com/RealStoicMind/status/2136266962707558517"
+   }
   }
  ],
  "problems": [],
@@ -58,6 +68,11 @@
    "video": "Nzj6ZNb7tR4",
    "title": "Patience Is a Strategy. One Room at a Time. #shorts",
    "desc": "Patience is a strategy. Every room, one move at a time, until the board looks the way you planned it.\n\nEdited and enhanced by AI.\n\n#realestate #strategy #checkmate #renovation"
+  },
+  {
+   "video": "GxRO0ZRUj9M",
+   "title": "Where Others See Risk, a Strategist Sees a Plan #shorts",
+   "desc": "Where others see risk, a strategist sees a plan. Start to finish, one house, every move on purpose.\n\nEdited and enhanced by AI.\n\n#realestate #strategy #checkmate #beforeandafter"
   }
  ]
 }
